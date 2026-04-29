@@ -1,0 +1,6 @@
+{
+  "name": "RTU Logic Master",
+  "description": "An AI-powered assistant for RTU engineers to analyze I/O lists, generate logic designs, and validate SCADA signals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Logic Generation", "Excel I/O Analysis", "Signal Validation"]
+}
